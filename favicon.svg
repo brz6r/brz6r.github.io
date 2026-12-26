@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Y favicon">
+	<rect width="64" height="64" fill="#fff" />
+	<text x="32" y="46" fill="#000" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="700" text-anchor="middle">Y</text>
+	<path d="M8 7h48" stroke="#ff4500" stroke-width="3" />
+	<path d="M8 57h48" stroke="#000" stroke-width="3" />
+	<style>
+		@media (prefers-color-scheme: dark) {
+			rect { fill: #000; }
+			text { fill: #fff; }
+			path:last-of-type { stroke: #fff; }
+		}
+	</style>
+</svg>
